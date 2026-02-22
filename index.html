@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+
+<head>
+  <meta charset="UTF-8">
+  <html lang="en">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Outfit:wght@500&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap"
+    rel="stylesheet">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+
+  <title>Frontend Mentor | Order summary card</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    * {
+      padding: 0;
+      margin: 0;
+      box-sizing: border-box;
+      font-family: "Red Hat Display", sans-serif;
+    }
+
+    body {
+      background-image: url("pattern-background-desktop.svg");
+      background-color: hsl(225, 100%, 94%);
+      background-repeat: no-repeat;
+      background-size: contain;
+      background-position: top;
+    }
+
+    main {
+      min-height: 100dvh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    img {
+      display: block;
+    }
+
+    .card {
+      padding: 30px 25px;
+      background-color: white;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+
+    }
+
+    h1 {
+      font-size: x-large;
+      font-weight: 900;
+    }
+
+    h1,
+    .plan span {
+      color: #1F2F56;
+    }
+
+    .summary {
+      width: 320px;
+      border-radius: 16px;
+      overflow: hidden;
+
+    }
+
+    .plan {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #F0F4FF;
+      padding: 12px;
+      border-radius: 5px;
+      font-size: small;
+    }
+
+    p {
+      color: hsl(224, 23%, 55%);
+      font-size: small;
+      font-weight: 500;
+
+    }
+
+    .plan a {
+      font-weight: 700;
+      color: hsl(245, 75%, 52%);
+      font-weight: 900;
+    }
+
+    .price {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    pre {
+      line-height: 1.4;
+    }
+
+    .btn {
+      text-decoration: none;
+      color: #7280A7;
+      font-size: small;
+      font-weight: 800;
+    }
+
+    button {
+      background-color: #382AE1;
+      color: white;
+      padding: 10px 0;
+      border-radius: 7px;
+      cursor: pointer;
+      font-weight: bold;
+      border: none;
+    }
+
+    button:hover {
+      background-color: #766CF1;
+    }
+
+    .plan a:hover {
+      color: #766CF1;
+    }
+
+    .btn:hover {
+      color: #1F2F56;
+    }
+
+    @media (max-width: 778px) {
+      body {
+        background-image: url("pattern-background-mobile.svg");
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+    <div class="summary">
+      <div class="bg">
+        <img src="illustration-hero.svg" alt="" width="320px">
+      </div>
+      <div class="card">
+        <h1>Order Summary</h1>
+        <p>You can now listen to millions of songs, audiobooks, and podcasts on any
+          device anywhere you like!</p>
+        <div class="plan">
+          <div>
+            <div class="price"><img src="icon-music.svg" alt="" width="35px">
+              <pre><span><b>Annual Plan</b></span>
+<p>$59.99/year</p></pre>
+            </div>
+          </div>
+          <a href="">Change</a>
+        </div>
+        <button>Proceed to Payment</button>
+        <a class="btn" href="">Cancel Order</a>
+      </div>
+    </div>
+  </main>
+</body>
+
+</html>
